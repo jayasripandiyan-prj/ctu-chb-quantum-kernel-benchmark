@@ -19,6 +19,7 @@ src/stats_utils.py        metrics, corrected repeated-CV test, record-level boot
 src/analysis.py           tables and statistics -> results/tables/*.csv
 src/figures.py            Figures 3-8 -> figures/
 src/numbercheck.py        checks the numbers stated in the manuscript
+src/shot_noise_psd.py     shot-noise check with negative eigenvalues removed (Section IV-F)
 tools/build_notebook.py   regenerates the (unexecuted) notebook
 data/README.md            how to obtain CTU-CHB (not redistributed here)
 results/tables/           CSV outputs of the run reported in the paper
@@ -42,6 +43,8 @@ Or open the notebook in Jupyter and run all cells. Order of execution inside the
 5. `analysis.run` – tables and tests;
 6. `figures.make_all` – figures;
 7. `numbercheck.claims` – compares recomputed values with the manuscript.
+
+The shot-noise check of Section IV-F runs separately after step 4: `python src/shot_noise_psd.py --out results` (about 30 s).
 
 Measured runtime: about 31 min on 2 CPU cores (step 4 is almost all of it; `CTU_N_JOBS` sets the number of parallel workers). Finished runs are cached in `results/runs/` and skipped on a rerun.
 

@@ -1,8 +1,10 @@
-"""Shot-noise check (Section IV-F): are AUC losses caused by negative eigenvalues of noisy kernels?
+"""Exploratory shot-noise check (Section IV-F): negative eigenvalues of noisy training kernels.
 
 Repeats the finite-shot analysis of analysis.py with the same random draws, once with the raw
-symmetrized noisy training kernel and once after projecting it onto the positive semidefinite cone
-(negative eigenvalues set to zero). Writes <out>/tables/shot_noise_psd_check.csv.
+symmetrized noisy training kernel and once after projecting only the training kernel onto the
+positive semidefinite cone (negative eigenvalues set to zero); the test kernel is not transformed,
+so this check does not determine how much of the AUC loss is due to indefiniteness.
+Writes <out>/tables/shot_noise_psd_check.csv.
 
 Usage (from the repository root, after src/run_all.py and src/features.py):
     python src/shot_noise_psd.py --out results

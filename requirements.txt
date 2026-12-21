@@ -1,0 +1,16 @@
+# Versions used to produce the results in the paper (Python 3.13.18)
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+pandas==3.0.5
+pyarrow==26.0.1
+joblib==1.6.0
+matplotlib==3.11.2
+wfdb==6.3.0
+# Running the notebook
+jupyter
+nbclient==0.11.0
+nbformat==5.11.1
+ipykernel==7.4.0
+# Optional: cross-check of the NumPy kernels (src/validate_pennylane.py)
+# pennylane==0.45.1

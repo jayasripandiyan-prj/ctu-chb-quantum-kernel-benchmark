@@ -64,7 +64,7 @@ Single database with 40 acidemic recordings; four inputs imposed by four qubits;
 
 ## Licence
 
-No licence has been chosen yet. Until one is added, all rights are reserved by the authors.
+The code is released under the MIT License (see `LICENSE`). The CTU-CHB data are not covered by this licence; they are distributed by PhysioNet under their own terms.
 
 ## Contact
 

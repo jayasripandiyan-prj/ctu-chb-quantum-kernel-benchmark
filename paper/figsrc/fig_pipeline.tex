@@ -15,7 +15,7 @@
   \node[b, right=of n5] (n6) {\textbf{6} Pick best mean inner\\ROC-AUC; refit on outer train};
   \node[b, below=1.25cm of n4] (n7) {\textbf{7} Predict held-out fold\\(Platt probabilities)};
   \node[b, right=of n7] (n8) {\textbf{8} Per-fold and pooled metrics\\ROC/PR-AUC, sens@90\% spec, Brier};
-  \node[b, right=of n8] (n9) {\textbf{9} Corrected repeated-CV tests,\\patient bootstrap, TOST $\pm$0.03};
+  \node[b, right=of n8] (n9) {\textbf{9} Corrected repeated-CV tests,\\record-level bootstrap,\\TOST $\pm$0.03};
   \draw[a] (n1) -- (n2); \draw[a] (n2) -- (n3);
   \draw[a] (n3.south) -- ++(0,-0.35) -| (n4.north);
   \draw[a] (n4) -- (n5); \draw[a] (n5) -- (n6);
